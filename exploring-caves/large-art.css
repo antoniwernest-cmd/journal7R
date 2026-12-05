@@ -1,0 +1,33 @@
+/* Reserve the viewport for reading and pictures, with all activity buttons still visible. */
+#app .large-art-mode .topbar{min-height:0!important;gap:6px!important;padding:4px 8px!important}
+#app .large-art-mode .wordmark{font-size:clamp(22px,2.1vw,30px)!important;line-height:1.1!important}
+#app .large-art-mode .wordmark small{font-size:10px!important;line-height:1.1!important}
+#app .large-art-mode .top-info{gap:5px!important}
+#app .large-art-mode .top-info button,#app .large-art-mode .top-info .badge{min-height:34px!important;padding:5px 8px!important;font-size:14px!important;line-height:1.2!important}
+#app .large-art-mode .capture-progress-pdf{min-height:36px!important;padding:7px 12px!important;font-size:15px!important}
+#app .large-art-mode .test-tools{gap:5px!important;margin:0!important;padding:0!important}
+#app .large-art-mode .test-tools button{min-height:36px!important;padding:5px 8px!important;font-size:clamp(12px,1vw,16px)!important;line-height:1.15!important}
+#app .large-art-mode .test-tools .section-tab-status{font-size:11px!important;line-height:1.05!important}
+#app .large-art-mode .test-tools button[aria-pressed="true"]:not(:has(.tab-complete)){background:var(--story-main)!important;border-color:var(--story-main)!important;color:white!important}
+#app .large-art-mode .comprehension-card{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;gap:0!important;min-height:0!important;padding:10px 12px!important;position:relative}
+#app .large-art-mode .comprehension-card>h2{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+#app .large-art-mode .comprehension-card>.question-page-tools{position:absolute;right:12px;top:10px;z-index:3;min-width:0!important;width:max-content!important;margin:0!important;padding:0!important;gap:4px!important}
+#app .large-art-mode .question-page-tools>[data-question-step],#app .large-art-mode .question-page-buttons>span{display:none!important}
+#app .large-art-mode .question-page-buttons{gap:5px!important}
+#app .large-art-mode .question-page-buttons button{min-width:36px!important;min-height:36px!important;padding:4px 7px!important;font-size:20px!important;line-height:1.15!important}
+#app .large-art-mode .comprehension-card>.tick-questions{grid-column:1;grid-row:1;grid-template-rows:minmax(0,1fr)!important;min-height:0!important}
+#app .large-art-mode .comprehension-card .tick-question:not([data-large-current]){display:none!important}
+#app .large-art-mode .comprehension-card>.section-save,#app .large-art-mode .comprehension-card>p{display:none!important}
+#app .large-art-mode .tick-question:not([hidden]){display:flex!important;flex-direction:column!important;min-height:0!important;height:100%!important;margin:0!important;padding:0!important;gap:6px!important}
+#app .large-art-mode .tick-question legend{flex:0 0 auto;line-height:1.4!important;margin:0!important;padding:0!important}
+#app .large-art-mode .tick-question-body{flex:1 1 auto;min-height:0!important}
+#app .large-art-mode .nine-picture-card .picture-pad{min-width:80px!important;padding:5px 10px!important;min-height:44px!important;max-height:none!important;font-size:clamp(17px,1.65vw,25px)!important;line-height:1.35!important}
+#app .large-art-mode .nine-picture-card .picture-pad>span{font:inherit!important;line-height:inherit!important;padding:0!important;min-height:0!important}
+@media(max-width:1500px){
+ #app .large-art-mode .topbar{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important}
+ #app .large-art-mode .title-and-capture{display:contents!important}
+ #app .large-art-mode .topbar .wordmark{grid-column:1;grid-row:1}
+ #app .large-art-mode .topbar .capture-progress-pdf{grid-column:2;grid-row:1;justify-self:end}
+ #app .large-art-mode .topbar .top-info{grid-column:1/-1;grid-row:2;justify-content:flex-end!important}
+}
+@media(orientation:portrait){#app .large-art-mode .top-info{justify-content:flex-start!important}#app .large-art-mode .question-page-buttons button{min-width:32px!important;min-height:34px!important;font-size:18px!important}#app .large-art-mode .comprehension-card{padding:8px!important}}

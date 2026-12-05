@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-05",
+  "scope": "Actual picture size in Questions and whole-word picture matching",
+  "stories": [
+    "white-water-rafting",
+    "outdoor-city-painting",
+    "the-subway-system",
+    "exploring-caves",
+    "snowshoeing",
+    "ice-fishing",
+    "street-car",
+    "museum",
+    "apple-farm",
+    "visiting-the-trading-card-show"
+  ],
+  "levels": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R"
+  ],
+  "viewports": [
+    [
+      1731,
+      909
+    ],
+    [
+      1385,
+      727
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1366,
+      600
+    ]
+  ],
+  "questionChecks": 1606,
+  "initialMatchingChecks": 300,
+  "finalMatchingChecks": 300,
+  "studentControlChecks": [
+    {
+      "slug": "the-subway-system",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "white-water-rafting",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "outdoor-city-painting",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "white-water-rafting",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "the-subway-system",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "outdoor-city-painting",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "exploring-caves",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "ice-fishing",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "snowshoeing",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "exploring-caves",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "ice-fishing",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "snowshoeing",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "street-car",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "museum",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "apple-farm",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "museum",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "street-car",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "apple-farm",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    },
+    {
+      "slug": "visiting-the-trading-card-show",
+      "matchingNinePlacements": true,
+      "layoutSteadyDuringPlacement": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToDescriptions": true
+    },
+    {
+      "slug": "visiting-the-trading-card-show",
+      "questionButtonsAndAnswers": true,
+      "resizeAndReloadPreserveWork": true,
+      "lockMovesToSentences": true
+    }
+  ],
+  "nativeTouchChecks": [
+    {
+      "slug": "visiting-the-trading-card-show",
+      "level": "E",
+      "nativeTouchToNinthPad": true,
+      "moveFromFilledPad": true,
+      "reloadRetainsPlacement": true
+    },
+    {
+      "slug": "white-water-rafting",
+      "level": "I",
+      "nativeTouchToNinthPad": true,
+      "moveFromFilledPad": true,
+      "reloadRetainsPlacement": true
+    }
+  ],
+  "actualTeacherAuditCodePath": true,
+  "allCurrentStoryTextVisibleBesideQuestions": true,
+  "allNineMatchingPicturesVisible": true,
+  "pictureGridStableDuringPlacement": true,
+  "autosaveResizeReloadAndLockAdvanceVerified": true,
+  "measuredPreview": {
+    "cssViewport": [
+      1385,
+      727
+    ],
+    "deviceScaleFactor": 1.25,
+    "screenPixels": [
+      1731,
+      909
+    ],
+    "question": {
+      "cssSide": 334,
+      "screenSide": 417.5
+    },
+    "matching": {
+      "sides": [
+        172.34375,
+        172.36328125,
+        172.36328125,
+        172.36328125,
+        172.36328125,
+        172.36328125,
+        172.36328125,
+        172.36328125,
+        172.34375
+      ],
+      "columns": "9",
+      "count": 9
+    },
+    "previews": "output/Reading-Layout-Preview-Dec5",
+    "errors": []
+  },
+  "contentAndAssessmentPDFs": "Unchanged by this layout-only update",
+  "errors": []
+}
